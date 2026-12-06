@@ -1,0 +1,7 @@
+.next
+node_modules
+coverage
+storybook-static
+package-lock.json
+api
+*.py
