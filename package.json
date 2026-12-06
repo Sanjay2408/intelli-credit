@@ -14,6 +14,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "vitest run",
+    "test:critical": "vitest run src/features/new-assessment src/lib/store src/lib/api",
     "test:watch": "vitest",
     "coverage": "vitest run --coverage",
     "storybook": "storybook dev -p 6006",
@@ -31,7 +32,7 @@
     ]
   },
   "engines": {
-    "node": ">=20.9"
+    "node": ">=22"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.3.2",

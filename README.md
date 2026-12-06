@@ -47,7 +47,7 @@ Next.js 15 (App Router)                     FastAPI (api/index.py)
 
 ## Run it
 
-Needs Node 20.9+ and Python 3.10+.
+Needs Node 24 (`.nvmrc`; 22 also works) and Python 3.10+.
 
 ```bash
 npm install
@@ -72,7 +72,7 @@ npm run dev               # terminal 2
 | `npm run storybook` | component library at http://localhost:6006                       |
 | `npm run build`     | production build                                                 |
 
-Git hooks: pre-commit runs lint-staged and the type check; pre-push runs the tests.
+Git hooks: pre-commit runs lint-staged, the type check and the critical-flow tests (assessment, session store, API client); pre-push runs the full suite.
 
 ## Tests
 
